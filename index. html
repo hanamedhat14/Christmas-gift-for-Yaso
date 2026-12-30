@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Christmas Gift 🎄</title>
+<style>
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: linear-gradient(150deg,#071c18,#174b36,#8b172b);
+  color: white;
+  font-family: Arial,sans-serif;
+  text-align: center;
+  overflow-x: hidden;
+}
+.container {
+  padding: 65px 20px;
+}
+h1 { color: #ffe6a3; font-size: 32px; }
+.tree { font-size: 100px; margin: 25px; }
+p { font-size: 19px; line-height: 2; }
+button {
+  background: #e8c36a;
+  color: #552020;
+  border: none;
+  padding: 16px 30px;
+  border-radius: 30px;
+  font-size: 19px;
+  cursor: pointer;
+}
+#message {
+  display: none;
+  margin: 30px auto;
+  padding: 20px;
+  background: #ffffff20;
+  border: 1px solid #ffe6a3;
+  border-radius: 20px;
+  line-height: 2;
+  font-size: 19px;
+}
+.snow {
+  position: fixed;
+  top: -10px;
+  color: white;
+  animation: fall 6s linear infinite;
+  pointer-events: none;
+}
+@keyframes fall {
+  to { transform: translateY(110vh); }
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+  <h1>Merry Christmas 🎄</h1>
+  <div class="tree">🎄</div>
+  <h2>To my special friend ❤️</h2>
+  <p>في هدية صغيرة مستنياكي...</p>
+  <button onclick="openGift()">افتحي هديتك 🎁</button>
+
+  <div id="message">
+    <h2>إلى ياسو الجميلة ❤️</h2>
+    كل سنة وإنتِ طيبة يا أحلى صديقة!
+    <br>
+    أتمنى سنتك الجديدة تكون مليانة فرحة
+    وضحك ونجاح وحاجات حلوة كتير.
+    <br>
+    وجودك في حياتي حاجة جميلة،
+    وربنا يديم صداقتنا دايماً.
+    <br><br>
+    Merry Christmas! 🎅❤️
+  </div>
+</div>
+
+<script>
+function openGift() {
+  document.getElementById("message").style.display = "block";
+}
+
+for(let i=0;i<35;i++){
+  let s=document.createElement("div");
+  s.className="snow";
+  s.innerHTML="❄";
+  s.style.left=Math.random()*100+"vw";
+  s.style.animationDelay=Math.random()*6+"s";
+  s.style.fontSize=(10+Math.random()*15)+"px";
+  document.body.appendChild(s);
+}
+</script>
+
+</body>
+</html>
